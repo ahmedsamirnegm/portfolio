@@ -47,7 +47,8 @@ h1{margin:0;font-size:0;line-height:0}
 footer{padding:40px 0 64px;border-top:1px solid var(--line);margin-top:34px;
  display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .btn{font:inherit;font-size:15px;font-weight:700;color:#fff;background:var(--ink);
- border:0;border-radius:999px;padding:13px 26px;cursor:pointer}
+ border:0;border-radius:999px;padding:13px 26px;cursor:pointer;text-decoration:none;
+ display:inline-block;transition:background .15s}
 .btn:hover{background:#2a2822}
 .hint{font-size:13px;color:var(--muted)}
 #lb{position:fixed;inset:0;background:rgba(14,13,10,.92);display:none;z-index:50;
@@ -108,8 +109,8 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);margin-top:34px;
  <p class="note">النماذج الاثناشر مبنية على براندات وهمية — الأسماء واللوجوهات من اختراعنا. أما «أعمال حقيقية» فشغل لعملاء فعليين.</p>
  <footer>
   <div>
-   <button class="btn" id="wa">تواصل واتساب</button>
-   <p class="hint" id="waHint">الرقم هيتضاف هنا قريب.</p>
+   <a class="btn" id="wa" href="https://wa.me/201040950595" target="_blank" rel="noopener">تواصل واتساب</a>
+   <p class="hint" id="waHint">أو على الرقم <span dir="ltr">+20 104 095 0595</span></p>
   </div>
   <p class="hint">أحمد سمير نجم · مصمم جرافيك</p>
  </footer>
@@ -156,11 +157,6 @@ footer{padding:40px 0 64px;border-top:1px solid var(--line);margin-top:34px;
   if(e.key==='Escape')close();
   if(e.key==='ArrowLeft')show(cur+1);
   if(e.key==='ArrowRight')show(cur-1);
- });
- var b=document.getElementById('wa');
- b.addEventListener('click',function(){
-  var h=document.getElementById('waHint');
-  h.textContent='الرقم هيتضاف هنا قريب — لحد ما أحمد يبعته.';
  });
 })();
 </script>
